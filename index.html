@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stephen Kimanthi | Developer & ML Student</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="#home" class="logo">SK<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <p class="greeting">👋 Hi, I'm</p>
+      <h1>Stephen <span>Kimanthi</span></h1>
+      <h2>Software Engineer & Machine Learning Student</h2>
+      <p class="hero-text">I build clean web applications and explore machine learning — turning ideas into working products. Currently studying Software Engineering at Houston University.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary">View My Work</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-card">
+        <div class="code-dots"><span></span><span></span><span></span></div>
+        <pre><code><span class="kw">const</span> stephen = {
+  role: <span class="str">"Software Engineer"</span>,
+  school: <span class="str">"Houston University"</span>,
+  focus: <span class="str">"Machine Learning"</span>,
+  location: <span class="str">"Kasarani"</span>,
+  openToWork: <span class="bool">true</span>
+};</code></pre>
+      </div>
+    </div>
+  </header>
+
+  <section class="section" id="about">
+    <h3 class="section-title">About Me</h3>
+    <p class="section-text">I'm <strong>Stephen Kimanthi</strong>, a Software Engineering student at <strong>Houston University</strong> and a machine learning enthusiast. I am passionate about building software that solves real problems. I enjoy writing clean code, learning new technologies, and blending <strong>web development</strong> with <strong>intelligent systems</strong>.</p>
+  </section>
+
+  <section class="section" id="skills">
+    <h3 class="section-title">Skills</h3>
+    <div class="skills-grid">
+      <div class="skill-card"><span class="skill-icon">🌐</span><span>HTML & CSS</span></div>
+      <div class="skill-card"><span class="skill-icon">⚡</span><span>JavaScript</span></div>
+      <div class="skill-card"><span class="skill-icon">🐍</span><span>Python</span></div>
+      <div class="skill-card"><span class="skill-icon">⚛️</span><span>React</span></div>
+      <div class="skill-card"><span class="skill-icon">🟢</span><span>Node.js</span></div>
+      <div class="skill-card"><span class="skill-icon">🤖</span><span>Machine Learning</span></div>
+      <div class="skill-card"><span class="skill-icon">🧠</span><span>TensorFlow</span></div>
+      <div class="skill-card"><span class="skill-icon">📊</span><span>Pandas & NumPy</span></div>
+      <div class="skill-card"><span class="skill-icon">🔧</span><span>Git & GitHub</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <h3 class="section-title">Projects</h3>
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="project-top"><span class="project-emoji">🤖</span><a href="#" class="project-link">↗</a></div>
+        <h4>ML Prediction App</h4>
+        <p>A web app that predicts outcomes using a trained machine learning model served via API.</p>
+        <div class="tags"><span>Python</span><span>Flask</span><span>Scikit-learn</span></div>
+      </article>
+      <article class="project-card">
+        <div class="project-top"><span class="project-emoji">💼</span><a href="#" class="project-link">↗</a></div>
+        <h4>Portfolio Website</h4>
+        <p>This responsive personal portfolio built with clean HTML, CSS, and JavaScript.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+      </article>
+      <article class="project-card">
+        <div class="project-top"><span class="project-emoji">📊</span><a href="#" class="project-link">↗</a></div>
+        <h4>Data Dashboard</h4>
+        <p>An interactive dashboard for visualizing datasets and discovering insights.</p>
+        <div class="tags"><span>Python</span><span>Pandas</span><span>Plotly</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- NEW CONTACT SECTION -->
+  <section class="section" id="contact">
+    <h3 class="section-title">Get In Touch</h3>
+    <p class="section-text">Want to work together, collaborate, or just say hi? Here is how you can reach me:</p>
+    
+    <div class="contact-info">
+      <p><strong>📧 Email:</strong> <a href="mailto:kimanthistephen120@gmail.com">kimanthistephen120@gmail.com</a></p>
+      <p><strong>📱 Phone:</strong> <a href="tel:+254710795014">0710 795 014</a></p>
+      <p><strong>📍 Location:</strong> Kasarani, Kenya</p>
+      <p><strong>🎓 Education:</strong> Houston University — BSc Software Engineering</p>
+    </div>
+
+    <!-- ADD YOUR LIVE LINKS HERE LATER -->
+    <div class="contact-links">
+      <a href="https://github.com/yourusername" target="_blank" class="btn primary">Visit My GitHub</a>
+      <a href="https://linkedin.com/in/yourusername" target="_blank" class="btn secondary">Connect on LinkedIn</a>
+    </div>
+  </section>
+
+  <footer><p>© <span id="year"></span> Stephen Kimanthi · Built with ❤️ and code.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
